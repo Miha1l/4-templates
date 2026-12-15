@@ -30,7 +30,7 @@ jobs:
           draft: false
           prerelease: false
       - name: Install Doxygen
-        run: sudo apt-get install doxygen -y
+        run: sudo apt-get install doxygen graphviz -y
       - name: Generate Doxygen Documentation
         run: doxygen Doxyfile
       - name: Deploy to GitHub Pages
