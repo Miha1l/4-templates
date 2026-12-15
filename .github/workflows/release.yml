@@ -20,14 +20,6 @@ jobs:
       - run: cmake . -DPATCH_VERSION=${{ github.run_number }}
       - run: cmake --build .
       - run: cmake --build . --target package
-      - name: Install Doxygen
-        run: sudo apt-get install doxygen -y
-      - name: Generate Doxygen Documentation
-        run: doxygen Doxyfile
-      - name: Deploy to GitHub Pages
-        uses: JamesIves/github-pages-deploy-action@v4
-        with:
-          folder: ./docs
       - name: Create & Upload Release
         id: create_upload_release
         uses: softprops/action-gh-release@v2
@@ -37,3 +29,11 @@ jobs:
           files: ./print_ip-0.0.${{ github.run_number }}-Linux.deb
           draft: false
           prerelease: false
+      - name: Install Doxygen
+        run: sudo apt-get install doxygen -y
+      - name: Generate Doxygen Documentation
+        run: doxygen Doxyfile
+      - name: Deploy to GitHub Pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: ./docs/html
