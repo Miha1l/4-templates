@@ -1,21 +1,33 @@
 var indexSectionsWithContent =
 {
-  0: "4rt",
-  1: "r",
-  2: "4t"
+  0: "4_acdhilmprst",
+  1: "i",
+  2: "clmpr",
+  3: "mp",
+  4: "i",
+  5: "_acdhps",
+  6: "4t"
 };
 
 var indexSectionNames =
 {
   0: "all",
-  1: "files",
-  2: "pages"
+  1: "classes",
+  2: "files",
+  3: "functions",
+  4: "variables",
+  5: "defines",
+  6: "pages"
 };
 
 var indexSectionLabels =
 {
   0: "All",
-  1: "Files",
-  2: "Pages"
+  1: "Classes",
+  2: "Files",
+  3: "Functions",
+  4: "Variables",
+  5: "Macros",
+  6: "Pages"
 };
 
