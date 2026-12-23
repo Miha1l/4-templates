@@ -84,7 +84,7 @@ template<
 >
 void print_ip(const T& value) {
     bool print_dot = false;
-    for (const auto elem : value) {
+    for (const auto &elem : value) {
         if (print_dot) {
             std::cout << ".";
         }
