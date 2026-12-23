@@ -106,8 +106,10 @@ template<
     std::enable_if_t<std::is_integral_v<T>, bool> = true
 >
 void print_ip(const T& value) {
+    using U = std::make_unsigned_t<T>;
+    U uvalue = static_cast<U>(value);
     for (std::size_t i = 0; i < sizeof(T); ++i) {
-        uint8_t byte = (value << (8 * i)) >> 8 * (sizeof(T) - 1);
+        uint8_t byte = (uvalue >> (8 * (sizeof(T) - 1 - i))) & 0xFF;
         if (i > 0) {
             std::cout << ".";
         }
