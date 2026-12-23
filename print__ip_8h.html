@@ -87,6 +87,7 @@ $(function() {
 <code>#include &lt;type_traits&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 <code>#include &lt;list&gt;</code><br />
 <code>#include &lt;tuple&gt;</code><br />
@@ -95,23 +96,25 @@ Include dependency graph for print_ip.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="print__ip_8h__incl.png" border="0" usemap="#asrc_2print__ip_8h" loading="lazy" alt=""/></div>
 <map name="asrc_2print__ip_8h" id="asrc_2print__ip_8h">
-<area shape="rect" title=" " alt="" coords="332,5,438,33"/>
+<area shape="rect" title=" " alt="" coords="374,5,479,33"/>
 <area shape="rect" title=" " alt="" coords="5,81,85,109"/>
-<area shape="poly" title=" " alt="" coords="333,34,100,83,99,78,332,28"/>
+<area shape="poly" title=" " alt="" coords="374,32,100,83,99,78,373,27"/>
 <area shape="rect" title=" " alt="" coords="108,81,174,109"/>
-<area shape="poly" title=" " alt="" coords="344,34,189,82,188,77,339,33"/>
+<area shape="poly" title=" " alt="" coords="375,35,190,83,188,78,371,32"/>
 <area shape="rect" title=" " alt="" coords="198,81,289,109"/>
-<area shape="poly" title=" " alt="" coords="362,33,283,76,281,71,357,34"/>
+<area shape="poly" title=" " alt="" coords="396,33,291,77,289,72,391,34"/>
 <area shape="rect" title=" " alt="" coords="314,81,373,109"/>
-<area shape="poly" title=" " alt="" coords="380,32,360,69,357,65,375,35"/>
+<area shape="poly" title=" " alt="" coords="414,33,371,73,368,68,409,34"/>
 <area shape="rect" title=" " alt="" coords="397,81,456,109"/>
-<area shape="poly" title=" " alt="" coords="394,31,414,68,409,66,391,36"/>
-<area shape="rect" title=" " alt="" coords="479,81,542,109"/>
-<area shape="poly" title=" " alt="" coords="408,31,478,73,473,73,407,36"/>
-<area shape="rect" title=" " alt="" coords="566,81,607,109"/>
-<area shape="poly" title=" " alt="" coords="422,31,554,80,549,80,421,36"/>
-<area shape="rect" title=" " alt="" coords="631,81,686,109"/>
-<area shape="poly" title=" " alt="" coords="438,31,619,80,613,80,438,36"/>
+<area shape="poly" title=" " alt="" coords="428,32,428,67,424,64,424,35"/>
+<area shape="rect" title=" " alt="" coords="480,81,576,109"/>
+<area shape="poly" title=" " alt="" coords="445,31,500,72,495,71,444,36"/>
+<area shape="rect" title=" " alt="" coords="600,81,663,109"/>
+<area shape="poly" title=" " alt="" coords="464,31,588,77,583,77,463,36"/>
+<area shape="rect" title=" " alt="" coords="687,81,728,109"/>
+<area shape="poly" title=" " alt="" coords="480,29,567,49,675,81,670,81,566,54,479,34"/>
+<area shape="rect" title=" " alt="" coords="752,81,807,109"/>
+<area shape="poly" title=" " alt="" coords="480,26,595,46,740,80,735,80,594,52,480,31"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -137,6 +140,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Специализация <a class="el" href="structis__vector__or__list.html" title="Типаж для проверки, является ли тип вектором или списком.">is_vector_or_list</a> для std::list.  <a href="structis__vector__or__list_3_01std_1_1list_3_01T_00_01Alloc_01_4_01_4.html#details">More...</a><br /></td></tr>
 <tr class="memitem:is_5Fhomogeneous_5Ftuple_3C_20T_20_3E" id="r_is_5Fhomogeneous_5Ftuple_3C_20T_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structis__homogeneous__tuple.html">is_homogeneous_tuple&lt; T &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Типаж для проверки, является ли тип однородным кортежом.  <a href="structis__homogeneous__tuple.html#details">More...</a><br /></td></tr>
+<tr class="memitem:is_5Fhomogeneous_5Ftuple_3C_20std_3A_3Atuple_3C_3E_20_3E" id="r_is_5Fhomogeneous_5Ftuple_3C_20std_3A_3Atuple_3C_3E_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structis__homogeneous__tuple_3_01std_1_1tuple_3_4_01_4.html">is_homogeneous_tuple&lt; std::tuple&lt;&gt; &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Специализация <a class="el" href="structis__homogeneous__tuple.html" title="Типаж для проверки, является ли тип однородным кортежом.">is_homogeneous_tuple</a> для пустого std::tuple.  <a href="structis__homogeneous__tuple_3_01std_1_1tuple_3_4_01_4.html#details">More...</a><br /></td></tr>
 <tr class="memitem:is_5Fhomogeneous_5Ftuple_3C_20std_3A_3Atuple_3C_20Args_2E_2E_2E_20_3E_20_3E" id="r_is_5Fhomogeneous_5Ftuple_3C_20std_3A_3Atuple_3C_20Args_2E_2E_2E_20_3E_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structis__homogeneous__tuple_3_01std_1_1tuple_3_01Args_8_8_8_01_4_01_4.html">is_homogeneous_tuple&lt; std::tuple&lt; Args... &gt; &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Специализация <a class="el" href="structis__homogeneous__tuple.html" title="Типаж для проверки, является ли тип однородным кортежом.">is_homogeneous_tuple</a> для std::tuple.  <a href="structis__homogeneous__tuple_3_01std_1_1tuple_3_01Args_8_8_8_01_4_01_4.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
@@ -151,6 +156,9 @@ Functions</h2></td></tr>
 <tr class="memitem:adc87c2202fc1519a6d2ff6fe1fc96a78" id="r_adc87c2202fc1519a6d2ff6fe1fc96a78"><td class="memTemplParams" colspan="2">template&lt;typename T, std::enable_if_t&lt; std::is_integral_v&lt; T &gt;, bool &gt; = true&gt; </td></tr>
 <tr class="memitem:adc87c2202fc1519a6d2ff6fe1fc96a78 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc87c2202fc1519a6d2ff6fe1fc96a78">print_ip</a> (const T &amp;value)</td></tr>
 <tr class="memdesc:adc87c2202fc1519a6d2ff6fe1fc96a78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вывод целого числа в формате IP-адреса.  <br /></td></tr>
+<tr class="memitem:a9de10c2a7a43126c51cc294ab179d2af" id="r_a9de10c2a7a43126c51cc294ab179d2af"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a9de10c2a7a43126c51cc294ab179d2af template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9de10c2a7a43126c51cc294ab179d2af">print_tuple_element</a> (const T &amp;value, std::size_t index)</td></tr>
+<tr class="memdesc:a9de10c2a7a43126c51cc294ab179d2af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вывод элемента кортежа как часть IP-адреса.  <br /></td></tr>
 <tr class="memitem:aa26c595818845bc47e410654c66042bb" id="r_aa26c595818845bc47e410654c66042bb"><td class="memTemplParams" colspan="2">template&lt;typename Tuple, std::size_t ... Is&gt; </td></tr>
 <tr class="memitem:aa26c595818845bc47e410654c66042bb template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa26c595818845bc47e410654c66042bb">print_tuple</a> (const Tuple &amp;t, std::index_sequence&lt; Is... &gt;)</td></tr>
 <tr class="memdesc:aa26c595818845bc47e410654c66042bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вывод элементов кортежа в формате IP-адреса.  <br /></td></tr>
@@ -346,6 +354,44 @@ template&lt;typename Tuple, std::size_t ... Is&gt; </div>
   </dd>
 </dl>
 <p>Вывод каждого элемента кортежа через точку (<span class="tt">.</span>). </p>
+
+</div>
+</div>
+<a id="a9de10c2a7a43126c51cc294ab179d2af" name="a9de10c2a7a43126c51cc294ab179d2af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9de10c2a7a43126c51cc294ab179d2af">&#9670;&#160;</a></span>print_tuple_element()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void print_tuple_element </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>index</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вывод элемента кортежа как часть IP-адреса. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>тип элемента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">value</td><td>значение элемента. </td></tr>
+    <tr><td class="paramname">index</td><td>индекс элемента в кортеже. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
