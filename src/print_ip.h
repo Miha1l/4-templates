@@ -134,6 +134,12 @@ template<typename T>
 struct is_homogeneous_tuple : std::false_type {};
 
 /**
+ * @brief Специализация is_homogeneous_tuple для пустого std::tuple.
+ */
+template<>
+struct is_homogeneous_tuple<std::tuple<>> : std::true_type {};
+
+/**
  * @brief Специализация is_homogeneous_tuple для std::tuple.
  * @tparam Args типы элементов кортежа.
  */
@@ -150,6 +156,20 @@ template<typename T>
 constexpr bool is_homogeneous_tuple_v = is_homogeneous_tuple<T>::value;
 
 /**
+ * @brief Вывод элемента кортежа как часть IP-адреса.
+ * @tparam T тип элемента.
+ * @param value значение элемента.
+ * @param index индекс элемента в кортеже.
+ */
+template<typename T>
+void print_tuple_element(const T &value, std::size_t index) {
+    if (index > 0) {
+        std::cout << ".";
+    }
+    std::cout << value;
+}
+
+/**
  * @brief Вывод элементов кортежа в формате IP-адреса.
  * @tparam Tuple тип кортежа.
  * @tparam Is пакет индексов элементов кортежа.
@@ -159,15 +179,8 @@ constexpr bool is_homogeneous_tuple_v = is_homogeneous_tuple<T>::value;
  * Вывод каждого элемента кортежа через точку (`.`).
  */
 template<typename Tuple, std::size_t ...Is>
-void print_tuple(const Tuple &t, std::index_sequence<Is...>) {
-    auto print_elem = [](const auto &value, std::size_t index) {
-        if (index > 0) {
-            std::cout << ".";
-        }
-        std::cout << value;
-    };
-
-    (print_elem(std::get<Is>(t), Is), ...);
+void print_tuple(const Tuple &t, std::index_sequence<Is...>) {     
+    (print_tuple_element(std::get<Is>(t), Is), ...);
     std::cout << "\n";
 }
 
